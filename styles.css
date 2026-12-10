@@ -50,7 +50,7 @@ h3{font-size:22px;line-height:1.25}
 .entry:last-child{border:0}
 .entry p{color:var(--muted);margin-top:8px}
 .entry small{color:var(--sage);font-weight:600}
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:25px}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:25px}
 .skill{border-top:2px solid var(--sage);padding:16px 0}
 .skill p{color:var(--muted);margin-top:7px}
 .contact{background:#28443b;color:white;padding:55px 0}
@@ -88,4 +88,9 @@ section{padding:45px 0}
     object-fit: cover;
     object-position: center 20%;
     border-radius: 4px;
+}
+
+.hero h1 {
+    color: #000000;
+    font-style: normal;
 }
